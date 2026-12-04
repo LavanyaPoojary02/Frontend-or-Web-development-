@@ -18,6 +18,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Simple Weather Website
   - Simple Expenses Tracker
   - Random Quotes
+  - Student Registration From 
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
