@@ -1,29 +1,57 @@
-<!DOCTYPE html>
 <html>
-  <head>
-    <title>Registration Form</title>
-  </head>
-  <body>
-    <h1>Registration Form</h1>
+    <head>
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="Student_Registration_Form.css">
+        <script src="Student_Registration.js" defer></script>
+    </head>
+    <body>
+        <h1>Student Registrtion Form</h1>
+    <form id="registrationForm">
+        <label>Student Name:</label>
+        <input type="text" id="name" placeholder="Enter a Name">
+        <br><br>
 
-    <form>
-      <label for="name">Name:</label><br>
-      <input type="text" id="name"><br><br>
+        <label>Student Email:</label>
+        <input type="email" id="email" placeholder="Enter a email">
+        <br><br>
 
-      <label for="email">Email:</label><br>
-      <input type="email" id="email"><br><br>
+        <label>Student Phone_Number:</label>
+        <input type="text" id="number" placeholder="Enter a Phone_Number">
+        <br><br>
 
-      <label for="password">Password:</label><br>
-      <input type="password" id="password"><br><br>
+        <label>Date of Birth:</label>
+        <input type="date" id="date">
+        <br><br>
 
-      <p>Gender:</p>
-      <input type="radio" id="male" name="gender">
-      <label for="male">Male</label>
-      <input type="radio" id="female" name="gender">
-      <label for="female">Female</label>
-      <br><br>
+        <label>Gender:</label>
+        <div class="gender-option">
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+</div>
 
-      <button type="submit">Register</button>
+        <div class="gender-option">
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+</div>
+
+<div class="gender-option">
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label>
+</div>
+        <br><br>
+
+        <label>Course</label>
+        <select id="course" >
+        <option value="">Select Course</option>
+        <option>BCA</option>
+        <option>BCOM</option>
+        <option>BA</option>
+        <option>BSC</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Submit</button>
     </form>
-  </body>
+    </body>
+    
 </html>
