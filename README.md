@@ -8,7 +8,7 @@ This repository contains small web pages and mini-projects created to practice c
 ## 🛠️ Skills I Practiced:-
 - HTML structure & tag
 - CSS styling (inline, internal, external)
-- JavaScript basic
+- JavaScript basics
 
 ## 📌 Status:-
 🟢 Actively learning and adding new projects.
