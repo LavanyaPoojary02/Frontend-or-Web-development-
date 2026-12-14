@@ -19,6 +19,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Simple Expenses Tracker
   - Random Quotes
   - Student Registration From
+  - Click-Counter-App
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
