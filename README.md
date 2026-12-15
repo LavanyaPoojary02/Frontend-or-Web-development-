@@ -20,6 +20,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Random Quotes
   - Student Registration From
   - Click-Counter-App
+  - Digital Clock App
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
