@@ -1,0 +1,30 @@
+body{
+    background-color:#F1F5F9 ;
+    font-family: Arial,sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.container {
+    background: #0F172A;
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    min-width: 300px;
+}
+h1 {
+    color: #1E3A8A;
+    text-align: center;
+}
+form{
+    background-color: white;
+    width: 400px;
+    padding: 25px;
+    margin:20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 6,5 );
+    box-sizing: border-box;
+}
