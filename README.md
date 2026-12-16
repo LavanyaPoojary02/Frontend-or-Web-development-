@@ -22,6 +22,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Click-Counter-App
   - Digital Clock App
   - Password Generator App
+  - Background Color Changer
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
