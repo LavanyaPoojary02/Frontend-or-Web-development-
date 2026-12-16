@@ -1,0 +1,38 @@
+body {
+    background-color: #F1F5F9;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    gap: 15px;
+}
+h1{
+    text-align: center;
+    color:  navy;
+    margin: 15px;
+    font-size: 28px;
+}
+p{
+    color: #475569;
+    font-size: 16px;
+    text-align: center;
+    margin: 20px;
+}
+button{
+    background-color: royalblue;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+button:hover{
+    background-color: darkblue;
+    color: white;
+    transition: 0.5s;
+}
