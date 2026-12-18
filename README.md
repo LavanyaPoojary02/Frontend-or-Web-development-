@@ -23,6 +23,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Digital Clock App
   - Password Generator App
   - Background Color Changer
+  - Shopping Cart App
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
