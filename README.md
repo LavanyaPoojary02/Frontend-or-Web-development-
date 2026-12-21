@@ -24,6 +24,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Password Generator App
   - Background Color Changer
   - Shopping Cart App
+  - Digital Note
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
