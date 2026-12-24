@@ -1,0 +1,92 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F5F9;
+    color: #0F172A;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#root > div {
+    width: 100%;
+    max-width: 550px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+p {
+    color: #64748B;
+    font-size: 16px;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    padding: 13px 16px;
+    margin: 7px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button.normal {
+    background-color: #F1F5F9;
+    color: #0F172A;
+    border: 1px solid #CBD5E1;
+    text-align: left;
+}
+
+button.normal:hover {
+    background-color: #E2E8F0;
+}
+
+button.selected {
+    background-color: #DBEAFE;
+    color: #1D4ED8;
+    border: 2px solid #2563EB;
+    text-align: left;
+}
+
+button:not(.normal):not(.selected) {
+    background-color: #2563EB;
+    color: white;
+    font-weight: bold;
+}
+
+button:not(.normal):not(.selected):hover {
+    background-color: #1D4ED8;
+}
+
+button:focus-visible {
+    outline: 3px solid #93C5FD;
+    outline-offset: 2px;
+}
