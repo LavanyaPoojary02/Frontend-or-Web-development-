@@ -25,6 +25,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Background Color Changer
   - Shopping Cart App
   - Digital Note
+  - Image Gallery
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
