@@ -1,0 +1,128 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5EBDD;
+    color: #3E2723;
+    line-height: 1.6;
+}
+
+/* Main heading */
+h1 {
+    background-color: #3E2723;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    font-size: 36px;
+}
+
+/* Navigation */
+nav {
+    background-color: #6F4E37;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F5CBA7;
+}
+
+/* Welcome section */
+h3 {
+    text-align: center;
+    margin-top: 25px;
+    color: #6F4E37;
+    font-size: 25px;
+}
+
+body > p {
+    text-align: center;
+    margin: 10px;
+}
+
+/* Section headings */
+h2 {
+    text-align: center;
+    color: #6F4E37;
+    margin: 30px 0 15px;
+    font-size: 28px;
+}
+
+/* Menu items */
+body > p:nth-of-type(2),
+body > p:nth-of-type(3),
+body > p:nth-of-type(4) {
+    background-color: #FFFFFF;
+    margin: 12px auto;
+    padding: 15px;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Coffee image */
+img {
+    display: block;
+    width: 80%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+/* Explore button */
+button {
+    display: block;
+    margin: 20px auto;
+    background-color: #6F4E37;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3E2723;
+}
+
+/* Footer */
+footer {
+    background-color: #3E2723;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    img {
+        width: 90%;
+        height: 220px;
+    }
+}
