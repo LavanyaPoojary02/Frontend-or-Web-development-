@@ -26,6 +26,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Shopping Cart App
   - Digital Note
   - Image Gallery
+  - Typing Speed
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
