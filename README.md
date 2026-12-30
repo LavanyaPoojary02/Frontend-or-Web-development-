@@ -27,6 +27,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Digital Note
   - Image Gallery
   - Typing Speed Test
+  - Movie Wishlist
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
