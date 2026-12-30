@@ -28,6 +28,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Image Gallery
   - Typing Speed Test
   - Movie Wishlist
+  - Attendance Tracker
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
