@@ -13,7 +13,7 @@ This repository contains small web pages and mini-projects created to practice c
 ## 📌 Status:-
 🟢 Actively learning and adding new projects.
 
-## 💻 Project I made:-
+## 💻 Project I made:
   - To-Do-List
   - Simple Weather Website
   - Simple Expenses Trackers
