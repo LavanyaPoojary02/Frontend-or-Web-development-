@@ -29,6 +29,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Typing Speed Test
   - Movie Wishlist
   - Attendance Tracker
+  - Habit Tracker
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
