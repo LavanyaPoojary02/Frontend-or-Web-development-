@@ -30,6 +30,7 @@ This repository contains small web pages and mini-projects created to practice c
   - Movie Wishlist
   - Attendance Tracker
   - Habit Tracker
+  - Water Tracker
   
 ## 👩‍💻 Author:-
 **Lavanya Poojary**  
