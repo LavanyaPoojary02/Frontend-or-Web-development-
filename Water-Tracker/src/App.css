@@ -1,0 +1,108 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.app h1 {
+  color: #1d4ed8;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.app > p {
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* Main tracker card */
+.water-tracker {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Headings */
+.water-tracker h2 {
+  font-size: 20px;
+  color: #334155;
+  margin: 18px 0 8px;
+}
+
+/* Water values */
+.water-tracker p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+/* Progress bar */
+.water-tracker progress {
+  width: 100%;
+  height: 16px;
+  margin: 15px 0 25px;
+  accent-color: #2563eb;
+}
+
+/* Buttons */
+.water-tracker button {
+  padding: 12px 20px;
+  margin: 6px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.water-tracker button:first-of-type {
+  background: #2563eb;
+  color: white;
+}
+
+.water-tracker button:first-of-type:hover {
+  background: #1d4ed8;
+}
+
+.water-tracker button:last-of-type {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.water-tracker button:last-of-type:hover {
+  background: #cbd5e1;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .app {
+    padding: 25px 15px;
+  }
+
+  .app h1 {
+    font-size: 26px;
+  }
+
+  .water-tracker {
+    padding: 20px;
+  }
+}
